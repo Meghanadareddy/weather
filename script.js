@@ -1,4 +1,4 @@
-const API_KEY = "YOUR_API_KEY";
+const API_KEY = "0BnbDBGX1RCfFwxkwGLmmn11JNNwoWbNDwXGA9xPN1Ndx9da7taWnNp8"; // ← replace this
 
 let page = 1;
 let query = "";
@@ -27,7 +27,7 @@ function displayImages(photos) {
     });
 }
 
-// Load trending initially
+// Load trending images
 function loadTrending() {
     page = 1;
     gallery.innerHTML = "";
@@ -43,7 +43,7 @@ function searchImages() {
     fetchImages(`https://api.pexels.com/v1/search?query=${query}&page=${page}&per_page=20`);
 }
 
-// Load more
+// Load more button
 loadMoreBtn.addEventListener("click", () => {
     page++;
 
